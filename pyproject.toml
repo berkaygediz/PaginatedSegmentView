@@ -1,0 +1,53 @@
+[project]
+name = "paginated-segment-view"
+dynamic = ["version"]
+description = "Paginated viewer for very large documents on PySide6: ~25k-block segments, warm/cool memory cycling, streaming build, SEGDOC4 save format."
+readme = "README.md"
+requires-python = ">=3.14"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Berkay Gediz" }]
+keywords = ["qt", "pyside6", "pagination", "large-documents", "segment"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "paginated-document-view>=1.0.0",
+    "pyside6>=6.11.1",
+    "zstandard>=0.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/berkaygediz/PaginatedSegmentView"
+Repository = "https://github.com/berkaygediz/PaginatedSegmentView"
+Issues = "https://github.com/berkaygediz/PaginatedSegmentView/issues"
+Changelog = "https://github.com/berkaygediz/PaginatedSegmentView/releases"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/paginated_segment_view"]
+
+[tool.hatch.version]
+path = "src/paginated_segment_view/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/examples",
+    "/bench",
+    "/demo",
+    "/docs",
+    "/probes",
+    "/README.md",
+    "/LICENSE",
+    "/SECURITY.md",
+    "/pyproject.toml",
+]
