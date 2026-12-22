@@ -5,8 +5,9 @@ import sys
 import time
 
 import psutil
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 SIZE = 1_200_000
 

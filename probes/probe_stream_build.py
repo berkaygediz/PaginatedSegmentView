@@ -11,8 +11,9 @@ import time
 
 import paginated_document_view as pdv
 import psutil
-from paginated_segment_view import SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentStore
 
 PHASE_B_BLOCKS = 1_200_000
 SEG_PARAS = 25_000

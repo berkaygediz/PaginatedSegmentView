@@ -5,8 +5,9 @@ import sys
 import time
 
 import psutil
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 BLOCKS = 300_000
 RSS_GATE_MB = 600.0

@@ -4,9 +4,10 @@ import hashlib
 import sys
 import time
 
-from paginated_segment_view import SegmentStore
 from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentStore
 
 BLOCKS = 100_000
 

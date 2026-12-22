@@ -7,8 +7,9 @@ from pathlib import Path
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 HTML = "".join(
     f"<p>Paragraph {index} in a segmented document.</p>" for index in range(240)

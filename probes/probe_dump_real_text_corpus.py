@@ -8,8 +8,9 @@ import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
-from paginated_segment_view import SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentStore
 
 CORPUS = os.path.join(ROOT, "bench", "compression_corpus_real")
 

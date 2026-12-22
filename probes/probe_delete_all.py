@@ -5,11 +5,12 @@ import sys
 import time
 
 import paginated_document_view as pdv
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtCore import QPoint, Qt
 from PySide6.QtGui import QTextCursor
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 BLOCKS = 75_000  # 3 segments
 

@@ -7,7 +7,6 @@ import sys
 import time
 
 import psutil
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import (
     QApplication,
@@ -16,6 +15,8 @@ from PySide6.QtWidgets import (
     QMainWindow,
     QToolBar,
 )
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 faulthandler.enable()
 

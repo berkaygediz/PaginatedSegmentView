@@ -17,6 +17,7 @@ from PySide6.QtWidgets import QApplication
 ROOT = Path(__file__).resolve().parents[1]
 
 from paginated_document_view import PaginatedDocumentView
+
 from paginated_segment_view import SegmentedWindow, SegmentStore
 
 NEEDLE = "NEEDLE_QUEST_7c3f"

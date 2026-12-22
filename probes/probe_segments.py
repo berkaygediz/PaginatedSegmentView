@@ -3,8 +3,9 @@
 import sys
 
 import paginated_document_view as pdv
-from paginated_segment_view import SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentStore
 
 BLOCKS = 300_000  # beyond the wall in ONE doc (8.5k pages) - segments must handle it
 
@@ -98,8 +99,9 @@ def main():
     )
 
     # GATE 3: paint sanity on a middle page (dark-pixel check).
-    from paginated_segment_view import SegmentedCanvas
     from PySide6.QtGui import QImage
+
+    from paginated_segment_view import SegmentedCanvas
 
     canvas = SegmentedCanvas(store)
     canvas.resize(1000, 1200)

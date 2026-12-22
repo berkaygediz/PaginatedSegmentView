@@ -6,8 +6,9 @@ import sys
 import time
 
 import psutil
-from paginated_segment_view import SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentStore
 
 
 def _rss_mb():

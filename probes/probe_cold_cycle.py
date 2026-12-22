@@ -6,8 +6,9 @@ import sys
 import time
 
 import psutil
-from paginated_segment_view import SegmentedWindow, SegmentStore
 from PySide6.QtWidgets import QApplication
+
+from paginated_segment_view import SegmentedWindow, SegmentStore
 
 BLOCKS = 100_000  # 5 segments
 
