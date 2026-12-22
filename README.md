@@ -224,7 +224,7 @@ python examples/basic.py
 
 The example builds a segmented store, saves it as a SEGDOC4 file, loads it, wraps it in a `SegmentedWindow`, and prints segment and page information.
 
-## Building and publishing with uv
+## Building and releasing with uv
 
 The package is self-contained and can be moved to its own repository without
 changes. Build distributions with uv from the package directory:
@@ -237,14 +237,18 @@ This writes the 1.0.0 wheel and source distribution (`dist/*.whl` and
 `dist/*.tar.gz`). The source distribution includes `src/`, `tests/`,
 `examples/`, `README.md`, `LICENSE`, `SECURITY.md`, and `pyproject.toml`.
 
-Publish with `uv publish --trusted-publishing always` or with
-`UV_PUBLISH_TOKEN=... uv publish`. A tag matching `v*` triggers the included
-`.github/workflows/release.yml`, which tests the package on Ubuntu and
-Windows, runs Ruff, runs the tests and example, builds the distributions,
-publishes to PyPI using trusted publishing, and attaches the wheel and source
-distribution to the GitHub release. Configure the PyPI trusted publisher for
-the repository, workflow `release.yml`, and environment `pypi` before pushing
-the first tag.
+Upload to PyPI manually when a release is ready. Use an account-scoped API
+token for a package's first upload and a project-scoped token afterwards:
+
+```bash
+UV_PUBLISH_TOKEN=... uv publish --trusted-publishing never
+```
+
+A tag matching `v*`, or a manual workflow run with a tag, triggers the
+included `.github/workflows/release.yml`. The workflow tests the package on
+Ubuntu and Windows, runs Ruff, runs the tests and example, builds the
+distributions, and attaches the wheel and source distribution to the GitHub
+release. It does not upload to PyPI.
 
 This package depends on `paginated-document-view>=1.0.0`. Publish
 `paginated-document-view` 1.0.0 to PyPI before publishing
