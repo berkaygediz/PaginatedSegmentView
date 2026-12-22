@@ -104,8 +104,7 @@ class WindowEditingMixin:
             plain_delete
             and len(holders) < 2
             and not (
-                holders
-                and any(self.store.is_cold(s) for s in self.store.segments)
+                holders and any(self.store.is_cold(s) for s in self.store.segments)
             )
         ):
             return False
@@ -553,9 +552,7 @@ class WindowEditingMixin:
             if proxy is not None:
                 proxy.hide()
             # a deleteLater'd donor cannot answer the paired undo: its
-            self._flow_pairs = [
-                (t, d) for (t, d) in self._flow_pairs if d is not donor
-            ]
+            self._flow_pairs = [(t, d) for (t, d) in self._flow_pairs if d is not donor]
             donor.deleteLater()
         self._apply_scene_rect()
         self.canvas.update()

@@ -457,7 +457,7 @@ class SegmentStore:
     ):
         """Build a store from an HTML string without a monolithic parse.
 
-Returns (store, stats); pages start as estimates and converge as segments warm."""
+        Returns (store, stats); pages start as estimates and converge as segments warm."""
         store = cls.__new__(cls)
         store.segments = []
         store._plan = None

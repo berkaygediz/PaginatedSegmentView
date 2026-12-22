@@ -126,7 +126,7 @@ class WindowSearchMixin:
     def replace_all(self, needle, replacement):
         """Replace all occurrences across segments.
 
-Returns the replacement count; cold segments are filtered before warming."""
+        Returns the replacement count; cold segments are filtered before warming."""
         count = 0
         for s in self.store.segments:
             # Same guard as the async path. continue is safe
